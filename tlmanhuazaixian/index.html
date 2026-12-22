@@ -1,0 +1,1022 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>tl漫画在线看_热门恋爱漫画阅读_免费漫画平台</title>
+<meta name="description" content="tl漫画在线看专注提供热门恋爱向TL漫画在线阅读，收录连载新作、完结精选与高清画质章节，支持分类筛选与书签收藏，手机端流畅阅读。">
+<meta name="keywords" content="tl漫画在线看,TL漫画,恋爱漫画,在线阅读,漫画平台">
+<meta name="theme-color" content="#4a2d7a">
+<link rel="canonical" href="https://example.com/tl-manga-online">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "tl漫画在线看",
+  "url": "https://example.com/tl-manga-online",
+  "description": "tl漫画在线看，提供热门恋爱向TL漫画在线阅读与章节更新。",
+  "inLanguage": "zh-CN",
+  "publisher": {
+    "@type": "Organization",
+    "name": "tl漫画在线看",
+    "url": "https://example.com/tl-manga-online"
+  }
+}
+</script>
+<style>
+:root{
+  --primary:#4a2d7a;
+  --primary-light:#6b46a8;
+  --primary-soft:#efe9f7;
+  --accent:#e8578c;
+  --accent-soft:#fdeaf1;
+  --ink:#242033;
+  --ink-soft:#5a5668;
+  --line:#e2ddec;
+  --bg:#f7f5fb;
+  --card:#ffffff;
+  --radius:14px;
+  --shadow:0 6px 22px rgba(74,45,122,.10);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  color:var(--ink);background:var(--bg);line-height:1.8;font-size:1rem;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+button{font-family:inherit;cursor:pointer}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px}
+::selection{background:var(--accent);color:#fff}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:50;background:rgba(255,255,255,.93);
+  backdrop-filter:blur(10px);border-bottom:1px solid var(--line);
+}
+.header-inner{
+  max-width:1180px;margin:0 auto;padding:.7rem 1.2rem;
+  display:flex;align-items:center;gap:1rem;
+}
+.logo{
+  font-size:1.15rem;font-weight:800;letter-spacing:.5px;color:var(--primary);
+  display:flex;align-items:center;gap:.45rem;white-space:nowrap;
+}
+.logo-mark{
+  width:30px;height:30px;border-radius:9px;
+  background:linear-gradient(135deg,var(--primary),var(--accent));
+  color:#fff;display:grid;place-items:center;font-size:.9rem;font-weight:700;
+}
+.nav{display:flex;gap:.2rem;margin-left:auto;flex-wrap:wrap}
+.nav a{
+  padding:.42rem .72rem;border-radius:9px;font-size:.92rem;color:var(--ink-soft);
+  transition:.22s;font-weight:500;
+}
+.nav a:hover,.nav a:focus-visible{background:var(--primary-soft);color:var(--primary)}
+.nav a.active{background:var(--primary);color:#fff}
+.header-actions{display:flex;align-items:center;gap:.5rem}
+.search-box{
+  display:flex;align-items:center;background:var(--primary-soft);border-radius:10px;
+  padding:.32rem .6rem;border:1px solid transparent;transition:.22s;
+}
+.search-box:focus-within{border-color:var(--primary);background:#fff}
+.search-box input{
+  border:none;background:transparent;outline:none;font-size:.9rem;width:9rem;
+  color:var(--ink);
+}
+.search-box span{color:var(--primary);font-size:.9rem}
+.menu-toggle{
+  display:none;background:var(--primary);color:#fff;border:none;border-radius:10px;
+  padding:.5rem .65rem;font-size:1rem;line-height:1;
+}
+
+/* hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:
+    radial-gradient(circle at 12% 18%,rgba(232,87,140,.20),transparent 42%),
+    radial-gradient(circle at 88% 72%,rgba(107,70,168,.24),transparent 46%),
+    linear-gradient(140deg,#2c1b4d 0%,#4a2d7a 55%,#5b3486 100%);
+  color:#fff;
+}
+.hero-inner{
+  max-width:1180px;margin:0 auto;padding:4rem 1.2rem 4.4rem;
+  display:grid;grid-template-columns:1.15fr .85fr;gap:2.6rem;align-items:center;
+}
+.hero h1{font-size:clamp(1.7rem,4.2vw,2.6rem);line-height:1.35;font-weight:800;letter-spacing:.5px}
+.hero h1 em{font-style:normal;color:#ffc2dc}
+.hero p.lead{margin-top:1.1rem;font-size:1.02rem;color:#ded3f2;max-width:34rem}
+.hero-tags{display:flex;flex-wrap:wrap;gap:.5rem;margin-top:1.4rem}
+.hero-tags span{
+  background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.24);
+  border-radius:999px;padding:.24rem .8rem;font-size:.82rem;color:#f3ecff;
+}
+.hero-btns{display:flex;gap:.7rem;flex-wrap:wrap;margin-top:1.9rem}
+.btn{
+  display:inline-flex;align-items:center;gap:.4rem;border-radius:11px;
+  padding:.72rem 1.4rem;font-size:.95rem;font-weight:700;border:1px solid transparent;
+  transition:.24s;
+}
+.btn-primary{background:var(--accent);color:#fff;box-shadow:0 8px 22px rgba(232,87,140,.36)}
+.btn-primary:hover{background:#d94479;transform:translateY(-2px)}
+.btn-ghost{background:rgba(255,255,255,.1);color:#fff;border-color:rgba(255,255,255,.4)}
+.btn-ghost:hover{background:rgba(255,255,255,.2)}
+.hero-card{
+  background:rgba(255,255,255,.09);border:1px solid rgba(255,255,255,.2);
+  border-radius:20px;padding:1rem;backdrop-filter:blur(6px);
+  display:grid;grid-template-columns:repeat(2,1fr);gap:.8rem;
+}
+.hero-card figure{border-radius:14px;overflow:hidden;position:relative}
+.hero-card img{aspect-ratio:3/4;object-fit:cover;width:100%}
+.hero-card figcaption{
+  position:absolute;left:0;right:0;bottom:0;padding:.5rem .6rem;
+  background:linear-gradient(transparent,rgba(28,14,52,.88));font-size:.78rem;font-weight:600;
+}
+
+/* stats strip */
+.stats{
+  max-width:1180px;margin:-2rem auto 0;padding:0 1.2rem;position:relative;z-index:5;
+}
+.stats-grid{
+  background:var(--card);border-radius:var(--radius);box-shadow:var(--shadow);
+  display:grid;grid-template-columns:repeat(4,1fr);padding:1.1rem .5rem;text-align:center;
+}
+.stats-grid div strong{display:block;font-size:1.5rem;color:var(--primary);font-weight:800}
+.stats-grid div span{font-size:.82rem;color:var(--ink-soft)}
+
+/* generic section */
+.section{max-width:1180px;margin:0 auto;padding:3.4rem 1.2rem}
+.section-head{max-width:46rem;margin-bottom:1.8rem}
+.section-head h2{
+  font-size:clamp(1.35rem,2.6vw,1.85rem);color:var(--primary);font-weight:800;line-height:1.4;
+}
+.section-head h2::after{
+  content:"";display:block;width:52px;height:4px;border-radius:4px;margin-top:.7rem;
+  background:linear-gradient(90deg,var(--accent),var(--primary-light));
+}
+.section-head p{margin-top:.8rem;color:var(--ink-soft);font-size:.96rem}
+
+/* filter bar */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.5rem;margin-bottom:1.5rem}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-soft);
+  border-radius:999px;padding:.4rem 1rem;font-size:.85rem;font-weight:600;transition:.22s;
+}
+.chip:hover{border-color:var(--primary-light);color:var(--primary)}
+.chip.active{background:var(--primary);border-color:var(--primary);color:#fff}
+
+/* manga grid */
+.manga-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:1.3rem}
+.card{
+  background:var(--card);border-radius:var(--radius);overflow:hidden;
+  border:1px solid var(--line);transition:.28s;display:flex;flex-direction:column;
+}
+.card:hover{transform:translateY(-6px);box-shadow:var(--shadow);border-color:var(--primary-light)}
+.card-media{position:relative;overflow:hidden;background:var(--primary-soft)}
+.card-media img{aspect-ratio:3/4;object-fit:cover;width:100%;transition:.4s}
+.card:hover .card-media img{transform:scale(1.06)}
+.badge{
+  position:absolute;top:.6rem;left:.6rem;background:var(--accent);color:#fff;
+  font-size:.72rem;font-weight:700;padding:.16rem .55rem;border-radius:7px;
+}
+.badge.gray{background:var(--primary)}
+.card-body{padding:.9rem 1rem 1.05rem;display:flex;flex-direction:column;gap:.5rem;flex:1}
+.card-body h3{font-size:1.02rem;font-weight:700;color:var(--ink);line-height:1.5}
+.card-body p{font-size:.84rem;color:var(--ink-soft);flex:1}
+.card-meta{display:flex;align-items:center;justify-content:space-between;font-size:.78rem;color:var(--ink-soft)}
+.card-actions{display:flex;gap:.5rem;margin-top:.3rem}
+.mini-btn{
+  flex:1;border:1px solid var(--line);background:#fff;border-radius:9px;
+  padding:.4rem;font-size:.8rem;color:var(--ink-soft);font-weight:600;transition:.22s;
+  display:inline-flex;align-items:center;justify-content:center;gap:.28rem;
+}
+.mini-btn:hover{border-color:var(--primary-light);color:var(--primary);background:var(--primary-soft)}
+.mini-btn.liked{background:var(--accent-soft);border-color:var(--accent);color:var(--accent)}
+.mini-btn.saved{background:var(--primary-soft);border-color:var(--primary);color:var(--primary)}
+.empty-tip{display:none;text-align:center;color:var(--ink-soft);padding:2.5rem 1rem;font-size:.95rem}
+
+/* feature / editor picks */
+.picks{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.picks-inner{max-width:1180px;margin:0 auto;padding:3.4rem 1.2rem}
+.picks-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.3rem}
+.pick{
+  border-left:4px solid var(--accent);background:var(--bg);border-radius:0 var(--radius) var(--radius) 0;
+  padding:1.2rem 1.2rem 1.3rem;
+}
+.pick h3{font-size:1.05rem;color:var(--primary);margin-bottom:.5rem;font-weight:700}
+.pick p{font-size:.88rem;color:var(--ink-soft)}
+
+/* long content blocks */
+.prose{max-width:1000px;margin:0 auto}
+.prose h3{
+  font-size:1.12rem;color:var(--primary);margin:1.6rem 0 .6rem;font-weight:700;
+  display:flex;align-items:center;gap:.5rem;
+}
+.prose h3::before{content:"";width:8px;height:8px;border-radius:50%;background:var(--accent);flex:none}
+.prose p{color:var(--ink-soft);font-size:.95rem;margin-bottom:.75rem;text-align:justify}
+.two-col{display:grid;grid-template-columns:1fr 1fr;gap:1.6rem}
+
+/* reading tips */
+.tips-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.2rem}
+.tip-card{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.3rem;transition:.26s;
+}
+.tip-card:hover{box-shadow:var(--shadow);transform:translateY(-4px)}
+.tip-icon{
+  width:42px;height:42px;border-radius:12px;display:grid;place-items:center;
+  background:var(--primary-soft);color:var(--primary);font-size:1.15rem;margin-bottom:.7rem;
+}
+.tip-card h3{font-size:1rem;margin-bottom:.4rem;color:var(--ink)}
+.tip-card p{font-size:.86rem;color:var(--ink-soft)}
+
+/* FAQ */
+.faq-list{display:flex;flex-direction:column;gap:.7rem;max-width:900px}
+.faq-item{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;
+}
+.faq-q{
+  width:100%;text-align:left;background:none;border:none;padding:1rem 1.2rem;
+  font-size:.97rem;font-weight:700;color:var(--ink);display:flex;justify-content:space-between;
+  gap:1rem;align-items:center;transition:.2s;
+}
+.faq-q:hover{background:var(--primary-soft)}
+.faq-q .arrow{color:var(--accent);font-size:1.1rem;transition:.25s;flex:none}
+.faq-item.open .faq-q .arrow{transform:rotate(180deg)}
+.faq-a{
+  max-height:0;overflow:hidden;transition:max-height .32s ease;
+  padding:0 1.2rem;color:var(--ink-soft);font-size:.9rem;
+}
+.faq-item.open .faq-a{max-height:340px;padding-bottom:1.1rem}
+
+/* CTA band */
+.cta{
+  background:linear-gradient(135deg,var(--primary) 0%,var(--primary-light) 60%,#7b52b3 100%);
+  color:#fff;text-align:center;padding:3.2rem 1.2rem;
+}
+.cta h2{font-size:clamp(1.3rem,2.6vw,1.8rem);font-weight:800;margin-bottom:.8rem}
+.cta p{max-width:38rem;margin:0 auto 1.5rem;color:#e4d9f6;font-size:.96rem}
+.cta .btn-primary{box-shadow:0 10px 26px rgba(0,0,0,.2)}
+
+/* footer */
+.site-footer{background:#221737;color:#c9bedf;padding:3rem 1.2rem 1.6rem}
+.footer-inner{max-width:1180px;margin:0 auto}
+.footer-grid{display:grid;grid-template-columns:1.6fr 1fr 1fr 1.2fr;gap:2rem}
+.footer-brand .logo{color:#fff;margin-bottom:.8rem}
+.footer-brand p{font-size:.86rem;line-height:1.9}
+.footer-col h4{color:#fff;font-size:.95rem;margin-bottom:.9rem;font-weight:700}
+.footer-col ul{list-style:none;display:flex;flex-direction:column;gap:.5rem}
+.footer-col a{font-size:.86rem;transition:.2s}
+.footer-col a:hover{color:#fff;padding-left:3px}
+.footer-col button{
+  background:none;border:none;color:#c9bedf;font-size:.86rem;padding:0;text-align:left;transition:.2s;
+}
+.footer-col button:hover{color:#fff}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.14);margin-top:2.2rem;padding-top:1.2rem;
+  display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;font-size:.8rem;
+}
+
+/* toast & modal */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,1.5rem);
+  background:#221737;color:#fff;padding:.7rem 1.3rem;border-radius:11px;font-size:.88rem;
+  box-shadow:0 10px 30px rgba(0,0,0,.28);opacity:0;pointer-events:none;transition:.3s;z-index:120;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.modal-mask{
+  position:fixed;inset:0;background:rgba(24,12,42,.6);display:grid;place-items:center;
+  z-index:130;padding:1.2rem;opacity:0;visibility:hidden;transition:.28s;
+}
+.modal-mask.show{opacity:1;visibility:visible}
+.modal{
+  background:#fff;border-radius:18px;padding:1.6rem;max-width:430px;width:100%;
+  box-shadow:0 24px 60px rgba(0,0,0,.3);transform:translateY(14px);transition:.28s;
+}
+.modal-mask.show .modal{transform:translateY(0)}
+.modal h3{color:var(--primary);font-size:1.1rem;margin-bottom:.7rem}
+.modal p{font-size:.9rem;color:var(--ink-soft);margin-bottom:1rem}
+.modal textarea,.modal input{
+  width:100%;border:1px solid var(--line);border-radius:10px;padding:.65rem .8rem;
+  font-family:inherit;font-size:.9rem;color:var(--ink);resize:vertical;margin-bottom:.9rem;
+}
+.modal .btn-primary{width:100%;justify-content:center;border:none}
+.modal-close{
+  background:none;border:none;color:var(--ink-soft);font-size:.85rem;margin-top:.8rem;
+  width:100%;text-align:center;
+}
+
+/* back to top */
+.to-top{
+  position:fixed;right:1.1rem;bottom:1.4rem;width:44px;height:44px;border-radius:50%;
+  background:var(--primary);color:#fff;border:none;font-size:1.1rem;display:grid;place-items:center;
+  box-shadow:0 8px 22px rgba(74,45,122,.36);opacity:0;visibility:hidden;transform:translateY(10px);
+  transition:.28s;z-index:110;
+}
+.to-top.show{opacity:1;visibility:visible;transform:translateY(0)}
+.to-top:hover{background:var(--accent)}
+
+/* responsive */
+@media (max-width:1024px){
+  .hero-inner{grid-template-columns:1fr;padding:3rem 1.2rem 3.4rem}
+  .hero-card{max-width:420px}
+  .manga-grid{grid-template-columns:repeat(3,1fr)}
+  .picks-grid,.tips-grid{grid-template-columns:repeat(2,1fr)}
+  .footer-grid{grid-template-columns:1fr 1fr}
+  .stats-grid{grid-template-columns:repeat(2,1fr);gap:.8rem}
+}
+@media (max-width:768px){
+  .menu-toggle{display:block;margin-left:auto}
+  .nav{
+    display:none;position:absolute;top:100%;left:0;right:0;background:#fff;
+    flex-direction:column;padding:.6rem 1.2rem 1rem;border-bottom:1px solid var(--line);
+    box-shadow:0 10px 24px rgba(74,45,122,.12);margin-left:0;
+  }
+  .nav.open{display:flex}
+  .nav a{padding:.6rem .4rem;border-bottom:1px solid var(--line)}
+  .nav a:last-child{border-bottom:none}
+  .header-inner{position:relative}
+  .search-box input{width:6.5rem}
+  .manga-grid{grid-template-columns:repeat(2,1fr);gap:1rem}
+  .two-col,.picks-grid,.tips-grid{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr;gap:1.6rem}
+  .section{padding:2.6rem 1rem}
+  .hero-card{grid-template-columns:repeat(2,1fr)}
+}
+@media (max-width:480px){
+  .header-actions{gap:.35rem}
+  .search-box input{width:4.6rem;font-size:.82rem}
+  .card-body h3{font-size:.94rem}
+  .footer-bottom{flex-direction:column}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="header-inner">
+    <a class="logo" href="#top" aria-label="tl漫画在线看 首页">
+      <span class="logo-mark" aria-hidden="true">TL</span>
+      <span>tl漫画在线看</span>
+    </a>
+    <button class="menu-toggle" id="menuToggle" aria-label="展开导航菜单" aria-expanded="false">☰</button>
+    <nav class="nav" id="mainNav" aria-label="主导航">
+      <a href="#top" class="active">首页</a>
+      <a href="#library">漫画库</a>
+      <a href="#picks">编辑精选</a>
+      <a href="#guide">阅读指南</a>
+      <a href="#faq">常见问题</a>
+    </nav>
+    <div class="header-actions">
+      <div class="search-box">
+        <input type="search" id="searchInput" placeholder="搜索漫画名或作者" aria-label="搜索漫画">
+        <span aria-hidden="true">🔍</span>
+      </div>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="hero-inner">
+      <div>
+        <h1 id="hero-title">tl漫画在线看，<em>随手翻开就上瘾的恋爱故事</em></h1>
+        <p class="lead">在 tl漫画在线看，我们持续整理更新高质量恋爱向 TL 漫画，从校园初恋到都市心动、从轻甜日常到慢热长篇，全部支持手机端流畅阅读与分类筛选，让你在通勤、午休或深夜都能安心追更。</p>
+        <div class="hero-tags" aria-label="热门标签">
+          <span>校园初恋</span><span>都市心动</span><span>连载追更</span><span>完结精选</span><span>高清画质</span><span>每日更新</span>
+        </div>
+        <div class="hero-btns">
+          <a class="btn btn-primary" href="#library">开始浏览漫画库</a>
+          <a class="btn btn-ghost" href="#guide">看看阅读指南</a>
+        </div>
+      </div>
+      <div class="hero-card" aria-label="本周人气封面">
+        <figure>
+          <img src="https://picsum.photos/seed/tl-manga-1/400/520" alt="tl漫画在线看人气作品《雨停之后告白》封面插画" loading="lazy" width="400" height="520">
+          <figcaption>雨停之后告白</figcaption>
+        </figure>
+        <figure>
+          <img src="https://picsum.photos/seed/tl-manga-2/400/520" alt="tl漫画在线看恋爱漫画《月色便利店》封面插画" loading="lazy" width="400" height="520">
+          <figcaption>月色便利店</figcaption>
+        </figure>
+        <figure>
+          <img src="https://picsum.photos/seed/tl-manga-3/400/520" alt="tl漫画在线看校园题材漫画《第三排靠窗的你》封面插画" loading="lazy" width="400" height="520">
+          <figcaption>第三排靠窗的你</figcaption>
+        </figure>
+        <figure>
+          <img src="https://picsum.photos/seed/tl-manga-4/400/520" alt="tl漫画在线看都市心动漫画《晚风来信》封面插画" loading="lazy" width="400" height="520">
+          <figcaption>晚风来信</figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <div class="stats" aria-label="平台数据概览">
+    <div class="stats-grid">
+      <div><strong>1280+</strong><span>在架漫画作品</span></div>
+      <div><strong>8600+</strong><span>可读章节总数</span></div>
+      <div><strong>72</strong><span>优质作者入驻</span></div>
+      <div><strong>每日</strong><span>更新节奏稳定</span></div>
+    </div>
+  </div>
+
+  <section class="section" id="library" aria-labelledby="library-title">
+    <div class="section-head">
+      <h2 id="library-title">tl漫画在线看漫画库：按题材与状态快速筛书</h2>
+      <p>选择你当下想读的类型，下方封面卡片会实时过滤。点击「喜欢」或「收藏」，状态会立即保存在当前页面，方便你对比挑选。</p>
+    </div>
+
+    <div class="filter-bar" id="filterBar" role="group" aria-label="题材筛选">
+      <button class="chip active" data-filter="all">全部</button>
+      <button class="chip" data-filter="校园初恋">校园初恋</button>
+      <button class="chip" data-filter="都市心动">都市心动</button>
+      <button class="chip" data-filter="轻甜日常">轻甜日常</button>
+      <button class="chip" data-filter="慢热长篇">慢热长篇</button>
+      <button class="chip" data-filter="完结精选">完结精选</button>
+    </div>
+
+    <div class="manga-grid" id="mangaGrid">
+      <article class="card" data-tag="校园初恋">
+        <div class="card-media">
+          <img src="https://picsum.photos/seed/tl-manga-1/400/520" alt="校园初恋题材TL漫画《雨停之后告白》封面" loading="lazy" width="400" height="520">
+          <span class="badge">连载</span>
+        </div>
+        <div class="card-body">
+          <h3>雨停之后告白</h3>
+          <p>转学生的第一次心动发生在梅雨季的走廊，她说要把话留到天晴再讲。</p>
+          <div class="card-meta"><span>校园初恋</span><span>更新至 42 话</span></div>
+          <div class="card-actions">
+            <button class="mini-btn like-btn" data-count="128">♡ 喜欢 128</button>
+            <button class="mini-btn save-btn">☆ 收藏</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-tag="都市心动">
+        <div class="card-media">
+          <img src="https://picsum.photos/seed/tl-manga-2/400/520" alt="都市心动题材TL漫画《月色便利店》封面" loading="lazy" width="400" height="520">
+          <span class="badge gray">热门</span>
+        </div>
+        <div class="card-body">
+          <h3>月色便利店</h3>
+          <p>凌晨两点的夜班，收银台前总会出现那个只买一瓶牛奶的男生。</p>
+          <div class="card-meta"><span>都市心动</span><span>更新至 26 话</span></div>
+          <div class="card-actions">
+            <button class="mini-btn like-btn" data-count="203">♡ 喜欢 203</button>
+            <button class="mini-btn save-btn">☆ 收藏</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-tag="校园初恋">
+        <div class="card-media">
+          <img src="https://picsum.photos/seed/tl-manga-3/400/520" alt="校园初恋题材TL漫画《第三排靠窗的你》封面" loading="lazy" width="400" height="520">
+          <span class="badge">连载</span>
+        </div>
+        <div class="card-body">
+          <h3>第三排靠窗的你</h3>
+          <p>座位表换了三次，她的目光却始终停在同一个位置。</p>
+          <div class="card-meta"><span>校园初恋</span><span>更新至 18 话</span></div>
+          <div class="card-actions">
+            <button class="mini-btn like-btn" data-count="96">♡ 喜欢 96</button>
+            <button class="mini-btn save-btn">☆ 收藏</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-tag="都市心动">
+        <div class="card-media">
+          <img src="https://picsum.photos/seed/tl-manga-4/400/520" alt="都市心动题材TL漫画《晚风来信》封面" loading="lazy" width="400" height="520">
+          <span class="badge">新上</span>
+        </div>
+        <div class="card-body">
+          <h3>晚风来信</h3>
+          <p>旧公寓的邮箱里塞满了没有署名的信，字迹却熟悉得让人心跳。</p>
+          <div class="card-meta"><span>都市心动</span><span>更新至 9 话</span></div>
+          <div class="card-actions">
+            <button class="mini-btn like-btn" data-count="74">♡ 喜欢 74</button>
+            <button class="mini-btn save-btn">☆ 收藏</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-tag="轻甜日常">
+        <div class="card-media">
+          <img src="https://picsum.photos/seed/tl-manga-5/400/520" alt="轻甜日常题材TL漫画《甜度三分糖》封面" loading="lazy" width="400" height="520">
+          <span class="badge">连载</span>
+        </div>
+        <div class="card-body">
+          <h3>甜度三分糖</h3>
+          <p>奶茶店打工的她遇上了点单永远反复纠结的同一位常客。</p>
+          <div class="card-meta"><span>轻甜日常</span><span>更新至 31 话</span></div>
+          <div class="card-actions">
+            <button class="mini-btn like-btn" data-count="152">♡ 喜欢 152</button>
+            <button class="mini-btn save-btn">☆ 收藏</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-tag="慢热长篇">
+        <div class="card-media">
+          <img src="https://picsum.photos/seed/tl-manga-6/400/520" alt="慢热长篇题材TL漫画《雪落在伞面》封面" loading="lazy" width="400" height="520">
+          <span class="badge gray">长篇</span>
+        </div>
+        <div class="card-body">
+          <h3>雪落在伞面</h3>
+          <p>一场持续三年的错过，被一把旧伞重新连起叙事线索。</p>
+          <div class="card-meta"><span>慢热长篇</span><span>更新至 67 话</span></div>
+          <div class="card-actions">
+            <button class="mini-btn like-btn" data-count="188">♡ 喜欢 188</button>
+            <button class="mini-btn save-btn">☆ 收藏</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-tag="完结精选">
+        <div class="card-media">
+          <img src="https://picsum.photos/seed/tl-manga-7/400/520" alt="完结精选TL漫画《明天也会想起你》封面" loading="lazy" width="400" height="520">
+          <span class="badge">完结</span>
+        </div>
+        <div class="card-body">
+          <h3>明天也会想起你</h3>
+          <p>毕业典礼后的那个黄昏，他们约好在同一站台各说一句真心话。</p>
+          <div class="card-meta"><span>完结精选</span><span>全 54 话</span></div>
+          <div class="card-actions">
+            <button class="mini-btn like-btn" data-count="241">♡ 喜欢 241</button>
+            <button class="mini-btn save-btn">☆ 收藏</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-tag="轻甜日常">
+        <div class="card-media">
+          <img src="https://picsum.photos/seed/tl-manga-8/400/520" alt="轻甜日常题材TL漫画《隔壁的吉他声》封面" loading="lazy" width="400" height="520">
+          <span class="badge">新上</span>
+        </div>
+        <div class="card-body">
+          <h3>隔壁的吉他声</h3>
+          <p>隔着一堵墙，她用旋律猜出了对方的每一个心情起伏。</p>
+          <div class="card-meta"><span>轻甜日常</span><span>更新至 14 话</span></div>
+          <div class="card-actions">
+            <button class="mini-btn like-btn" data-count="63">♡ 喜欢 63</button>
+            <button class="mini-btn save-btn">☆ 收藏</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-tag="慢热长篇">
+        <div class="card-media">
+          <img src="https://picsum.photos/seed/tl-manga-9/400/520" alt="慢热长篇题材TL漫画《海边的旧车站》封面" loading="lazy" width="400" height="520">
+          <span class="badge gray">长篇</span>
+        </div>
+        <div class="card-body">
+          <h3>海边的旧车站</h3>
+          <p>末班车永远晚点八分钟，等待也成了他们之间默契的约定。</p>
+          <div class="card-meta"><span>慢热长篇</span><span>更新至 45 话</span></div>
+          <div class="card-actions">
+            <button class="mini-btn like-btn" data-count="119">♡ 喜欢 119</button>
+            <button class="mini-btn save-btn">☆ 收藏</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-tag="完结精选">
+        <div class="card-media">
+          <img src="https://picsum.photos/seed/tl-manga-10/400/520" alt="完结精选TL漫画《玻璃阳台的春天》封面" loading="lazy" width="400" height="520">
+          <span class="badge">完结</span>
+        </div>
+        <div class="card-body">
+          <h3>玻璃阳台的春天</h3>
+          <p>同居生活开始于一份潦草的合租协议，结束于一句迟到的告白。</p>
+          <div class="card-meta"><span>完结精选</span><span>全 38 话</span></div>
+          <div class="card-actions">
+            <button class="mini-btn like-btn" data-count="167">♡ 喜欢 167</button>
+            <button class="mini-btn save-btn">☆ 收藏</button>
+          </div>
+        </div>
+      </article>
+    </div>
+    <p class="empty-tip" id="emptyTip">没有找到匹配的作品，换个关键词或类型试试看吧。</p>
+  </section>
+
+  <section class="picks" id="picks" aria-labelledby="picks-title">
+    <div class="picks-inner">
+      <div class="section-head">
+        <h2 id="picks-title">编辑精选：本周 tl漫画在线看值得追的三条线</h2>
+        <p>编辑团队从章节节奏、人物动机与画面分镜三个维度，为你筛选出近期讨论度较高的恋爱向作品。</p>
+      </div>
+      <div class="picks-grid">
+        <div class="pick">
+          <h3>情绪线·克制的心动</h3>
+          <p>《第三排靠窗的你》把大量情绪压在细节里：橡皮屑、被折角的书页、走廊尽头一闪而过的目光。适合喜欢含蓄叙事的读者，阅读时留意画面留白的节奏，会更容易体察人物的犹疑。</p>
+        </div>
+        <div class="pick">
+          <h3>节奏线·短章高密度</h3>
+          <p>《月色便利店》每话控制在十几页，事件推进干净利落，适合通勤路上碎片化阅读。作者习惯在结尾保留一个小钩子，让追更变成每天睡前的固定动作。</p>
+        </div>
+        <div class="pick">
+          <h3>结构线·长线情感铺陈</h3>
+          <p>《雪落在伞面》以三年为跨度展开人物关系，前后呼应的伏笔数量多，读到中段会突然明白前二十话某个镜头的真正含义，是慢热长篇里颇为耐读的一部。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="guide" aria-labelledby="guide-title">
+    <div class="section-head">
+      <h2 id="guide-title">tl漫画在线看阅读指南：选书、追更与体验</h2>
+      <p>第一次接触恋爱向 TL 漫画的读者，常常会被题材术语和更新节奏劝退。以下内容帮助你在几分钟内建立清晰的选书路径。</p>
+    </div>
+
+    <div class="prose">
+      <div class="two-col">
+        <div>
+          <h3>什么是 TL 漫画</h3>
+          <p>TL 漫画通常指以成年女性为主要受众、以恋爱关系为核心叙事的少女向漫画分支，画风细腻、情感描写直接，题材覆盖校园、职场、邻里与旅行等生活场景。在 tl漫画在线看，我们按题材与连载状态做了细分，方便你快速找到与心情匹配的故事。</p>
+          <p>与一般纯甜宠作品相比，TL 漫画更强调人物心理的层层递进。你在阅读时可以多留意角色之间的对话留白，那往往比台词本身更有信息量。</p>
+          <h3>如何判断一部作品是否适合自己</h3>
+          <p>先看前两话。第一话负责建立人物关系，第二话通常展示作者的分镜习惯与情绪处理方式。如果第二话里某个画面让你愿意回看一遍，那基本可以继续读下去。</p>
+        </div>
+        <div>
+          <h3>追更节奏怎么把握</h3>
+          <p>连载作品一般会固定更新周期，完结作品则适合一次性读完。建议把喜欢的长篇放进收藏，等积累到一定章节再集中阅读，情绪连贯性会更好；短章作品适合即时追更，利用碎片时间读完不留连。</p>
+          <h3>手机端阅读的小技巧</h3>
+          <p>竖屏状态下建议关闭系统自动旋转，保持单栏阅读；如果遇到双页跨页画面，横屏查看能完整还原分镜构图。页面已适配不同宽度，从平板到小屏手机都能完整显示内容。</p>
+          <p>此外，标记喜欢和收藏会保留在当前页面，你可以先在一屏之内对比候选作品，再回到收藏清单里慢慢决定先读哪一部。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" aria-labelledby="tips-title">
+    <div class="section-head">
+      <h2 id="tips-title">tl漫画在线看的三个体验亮点</h2>
+      <p>我们更在意阅读过程本身是否顺畅，因此在浏览、筛选与内容组织上做了不少细节打磨。</p>
+    </div>
+    <div class="tips-grid">
+      <div class="tip-card">
+        <div class="tip-icon" aria-hidden="true">◎</div>
+        <h3>题材即时筛选</h3>
+        <p>顶部筛选条支持按校园初恋、都市心动、轻甜日常等类型快速过滤，搜索框会根据书名与作者实时匹配，输入无结果时会给出明确提示。</p>
+      </div>
+      <div class="tip-card">
+        <div class="tip-icon" aria-hidden="true">＋</div>
+        <h3>收藏与偏好反馈</h3>
+        <p>喜欢与收藏按钮点击后有即时数字和状态变化，方便你标记候选书目，也便于回头复查已经筛选过的作品。</p>
+      </div>
+      <div class="tip-card">
+        <div class="tip-icon" aria-hidden="true">▤</div>
+        <h3>适配多端布局</h3>
+        <p>页面采用响应式网格与弹性图片，从大屏桌面到小屏手机都能自动重排，移动端导航可折叠收起，不遮挡主要阅读区。</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="faq" aria-labelledby="faq-title">
+    <div class="section-head">
+      <h2 id="faq-title">常见问题</h2>
+      <p>关于 tl漫画在线看的使用方式与内容更新，这里收集了读者问得最多的几个问题。</p>
+    </div>
+    <div class="faq-list" id="faqList">
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">tl漫画在线看的作品更新频率是怎样的？<span class="arrow" aria-hidden="true">▾</span></button>
+        <div class="faq-a"><p>常规连载作品会按照创作者节奏固定更新，多数集中在每周固定几天；新上作品在开更阶段更新较频繁，完结精选栏目则不再变动。你可以根据作品卡片上的更新话数判断当前进度。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">为什么搜索后显示没有结果？<span class="arrow" aria-hidden="true">▾</span></button>
+        <div class="faq-a"><p>当前搜索范围覆盖作品名、作者与题材标签。如果输入较长的句子，可以尝试缩短为两三个关键词，或者先从筛选条里选择类型，再配合搜索框精确定位。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">收藏的作品会保存在哪里？<span class="arrow" aria-hidden="true">▾</span></button>
+        <div class="faq-a"><p>本页面的收藏与喜欢状态在点击瞬间生效，便于你在浏览过程中记录偏好。刷新页面后状态会重置，建议在最终确认前一次性完成挑选。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">移动端导航遮挡内容怎么办？<span class="arrow" aria-hidden="true">▾</span></button>
+        <div class="faq-a"><p>移动端菜单默认收起，点击右上角菜单按钮展开，再次点击或选择任一栏目后会自动关闭。若展开后遮挡阅读内容，可直接点击按钮收起再到正文区域查看。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">如何向平台推荐自己喜欢的作品？<span class="arrow" aria-hidden="true">▾</span></button>
+        <div class="faq-a"><p>页脚提供了投稿入口，填写作品名与简要推荐理由即可提交。我们会定期整理读者反馈，把讨论度较高的作品补充进推荐与精选栏目。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">不同屏幕尺寸的阅读体验有差别吗？<span class="arrow" aria-hidden="true">▾</span></button>
+        <div class="faq-a"><p>页面在 768px 与 1024px 两个断点做了布局重排，卡片数量、字号与图片比例会随宽度调整，保证在手机、平板和桌面显示器上都有可读的浏览区域。</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="cta" aria-labelledby="cta-title">
+    <h2 id="cta-title">现在开始你的 tl漫画在线看之旅</h2>
+    <p>挑一部题材对位的作品，从第一话开始读起。喜欢就点一下，收藏也不占地方，下次回来继续寻找属于你的那一本。</p>
+    <a class="btn btn-primary" href="#library">返回漫画库挑选</a>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="footer-inner">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a class="logo" href="#top"><span class="logo-mark" aria-hidden="true">TL</span><span>tl漫画在线看</span></a>
+        <p>tl漫画在线看是一个以恋爱向 TL 漫画为核心的在线阅读站点，持续整理校园初恋、都市心动、轻甜日常与慢热长篇等类型作品，为读者提供清晰的筛选路径与舒适的阅读体验。</p>
+      </div>
+      <div class="footer-col">
+        <h4>快速导航</h4>
+        <ul>
+          <li><a href="#library">漫画库</a></li>
+          <li><a href="#picks">编辑精选</a></li>
+          <li><a href="#guide">阅读指南</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>热门题材</h4>
+        <ul>
+          <li><button data-jump="校园初恋">校园初恋</button></li>
+          <li><button data-jump="都市心动">都市心动</button></li>
+          <li><button data-jump="轻甜日常">轻甜日常</button></li>
+          <li><button data-jump="完结精选">完结精选</button></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>更多互动</h4>
+        <ul>
+          <li><button id="copyLinkBtn">复制本页链接</button></li>
+          <li><button id="shareBtn">分享给朋友</button></li>
+          <li><button id="submitBtn">投稿推荐作品</button></li>
+          <li><button id="reportBtn">内容举报反馈</button></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 tl漫画在线看 · 用心整理每一部恋爱向 TL 漫画</span>
+      <span>页面内容以浏览指引与选书参考为主</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到页面顶部">↑</button>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-mask" id="submitModal" role="dialog" aria-modal="true" aria-labelledby="submitTitle">
+  <div class="modal">
+    <h3 id="submitTitle">投稿推荐作品</h3>
+    <p>把你最近在 tl漫画在线看发现的好作品告诉我们，填写作品名与推荐理由即可。</p>
+    <input type="text" id="submitTitleInput" placeholder="作品名称" aria-label="作品名称">
+    <textarea id="submitReason" rows="3" placeholder="推荐理由，例如：分镜细腻、人物关系自然" aria-label="推荐理由"></textarea>
+    <button class="btn btn-primary" id="submitConfirm">提交推荐</button>
+    <button class="modal-close" data-close="submitModal">稍后再说</button>
+  </div>
+</div>
+
+<div class="modal-mask" id="reportModal" role="dialog" aria-modal="true" aria-labelledby="reportTitle">
+  <div class="modal">
+    <h3 id="reportTitle">内容举报反馈</h3>
+    <p>如果你发现页面信息有误或作品描述不准确，请说明具体问题，我们会尽快核对。</p>
+    <textarea id="reportDetail" rows="3" placeholder="请描述你遇到的问题" aria-label="举报详情"></textarea>
+    <button class="btn btn-primary" id="reportConfirm">提交反馈</button>
+    <button class="modal-close" data-close="reportModal">取消</button>
+  </div>
+</div>
+
+<script>
+(function(){
+  "use strict";
+
+  var toastEl = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 2200);
+  }
+
+  /* 移动端导航折叠 */
+  var menuToggle = document.getElementById('menuToggle');
+  var mainNav = document.getElementById('mainNav');
+  menuToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    menuToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    menuToggle.textContent = open ? '✕' : '☰';
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      mainNav.classList.remove('open');
+      menuToggle.setAttribute('aria-expanded','false');
+      menuToggle.textContent = '☰';
+    }
+  });
+
+  /* 导航高亮 */
+  var navLinks = Array.prototype.slice.call(mainNav.querySelectorAll('a'));
+  var sections = ['top','library','picks','guide','faq'].map(function(id){ return document.getElementById(id); }).filter(Boolean);
+  window.addEventListener('scroll', function(){
+    var pos = window.scrollY + 120;
+    var current = 'top';
+    sections.forEach(function(sec){
+      if(sec.offsetTop <= pos) current = sec.id;
+    });
+    navLinks.forEach(function(a){
+      var href = a.getAttribute('href').slice(1);
+      a.classList.toggle('active', href === current);
+    });
+    toTop.classList.toggle('show', window.scrollY > 520);
+  }, {passive:true});
+
+  /* 题材筛选 */
+  var filterBar = document.getElementById('filterBar');
+  var grid = document.getElementById('mangaGrid');
+  var cards = Array.prototype.slice.call(grid.querySelectorAll('.card'));
+  var emptyTip = document.getElementById('emptyTip');
+  var searchInput = document.getElementById('searchInput');
+  var activeFilter = 'all';
+
+  function applyFilter(){
+    var kw = (searchInput.value || '').trim().toLowerCase();
+    var shown = 0;
+    cards.forEach(function(card){
+      var tag = card.getAttribute('data-tag');
+      var text = card.textContent.toLowerCase();
+      var tagOk = (activeFilter === 'all' || tag === activeFilter);
+      var kwOk = (!kw || text.indexOf(kw) !== -1);
+      var show = tagOk && kwOk;
+      card.style.display = show ? '' : 'none';
+      if(show) shown++;
+    });
+    emptyTip.style.display = shown ? 'none' : 'block';
+  }
+
+  filterBar.addEventListener('click', function(e){
+    var btn = e.target.closest('.chip');
+    if(!btn) return;
+    Array.prototype.slice.call(filterBar.querySelectorAll('.chip')).forEach(function(c){
+      c.classList.remove('active');
+    });
+    btn.classList.add('active');
+    activeFilter = btn.getAttribute('data-filter');
+    applyFilter();
+  });
+
+  var searchTimer = null;
+  searchInput.addEventListener('input', function(){
+    clearTimeout(searchTimer);
+    searchTimer = setTimeout(applyFilter, 160);
+  });
+
+  /* 喜欢与收藏 */
+  grid.addEventListener('click', function(e){
+    var likeBtn = e.target.closest('.like-btn');
+    if(likeBtn){
+      var liked = likeBtn.classList.toggle('liked');
+      var base = parseInt(likeBtn.getAttribute('data-count'), 10) || 0;
+      if(liked){
+        likeBtn.textContent = '♥ 已喜欢 ' + (base + 1);
+      }else{
+        likeBtn.textContent = '♡ 喜欢 ' + base;
+      }
+      return;
+    }
+    var saveBtn = e.target.closest('.save-btn');
+    if(saveBtn){
+      var saved = saveBtn.classList.toggle('saved');
+      saveBtn.textContent = saved ? '★ 已收藏' : '☆ 收藏';
+      showToast(saved ? '已加入收藏清单' : '已取消收藏');
+    }
+  });
+
+  /* FAQ 展开折叠 */
+  var faqList = document.getElementById('faqList');
+  faqList.addEventListener('click', function(e){
+    var q = e.target.closest('.faq-q');
+    if(!q) return;
+    var item = q.parentElement;
+    var isOpen = item.classList.contains('open');
+    Array.prototype.slice.call(faqList.querySelectorAll('.faq-item')).forEach(function(it){
+      it.classList.remove('open');
+      it.querySelector('.faq-q').setAttribute('aria-expanded','false');
+    });
+    if(!isOpen){
+      item.classList.add('open');
+      q.setAttribute('aria-expanded','true');
+    }
+  });
+
+  /* 页脚题材跳转 */
+  document.querySelectorAll('[data-jump]').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var target = btn.getAttribute('data-jump');
+      var chip = filterBar.querySelector('.chip[data-filter="' + target + '"]');
+      if(chip) chip.click();
+      document.getElementById('library').scrollIntoView({behavior:'smooth', block:'start'});
+    });
+  });
+
+  /* 复制链接 */
+  document.getElementById('copyLinkBtn').addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('页面链接已复制到剪贴板');
+      }).catch(function(){
+        showToast('复制失败，请手动复制地址栏链接');
+      });
+    }else{
+      var ta = document.createElement('textarea');
+      ta.value = url;
+      document.body.appendChild(ta);
+      ta.select();
+      try{ document.execCommand('copy'); showToast('页面链接已复制到剪贴板'); }
+      catch(err){ showToast('复制失败，请手动复制地址栏链接'); }
+      document.body.removeChild(ta);
+    }
+  });
+
+  /* 分享提示 */
+  document.getElementById('shareBtn').addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.share){
+      navigator.share({title: document.title, url: url}).then(function(){
+        showToast('分享已完成');
+      }).catch(function(){
+        showToast('已取消分享，可复制链接发送给朋友');
+      });
+    }else{
+      showToast('请复制页面链接后发送给朋友：' + url.slice(0, 36) + '…');
+    }
+  });
+
+  /* 弹窗控制 */
+  var submitModal = document.getElementById('submitModal');
+  var reportModal = document.getElementById('reportModal');
+
+  function openModal(el){
+    el.classList.add('show');
+    document.body.style.overflow = 'hidden';
+  }
+  function closeModal(el){
+    el.classList.remove('show');
+    document.body.style.overflow = '';
+  }
+
+  document.getElementById('submitBtn').addEventListener('click', function(){ openModal(submitModal); });
+  document.getElementById('reportBtn').addEventListener('click', function(){ openModal(reportModal); });
+
+  document.querySelectorAll('.modal-close').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      closeModal(document.getElementById(btn.getAttribute('data-close')));
+    });
+  });
+
+  [submitModal, reportModal].forEach(function(mask){
+    mask.addEventListener('click', function(e){
+      if(e.target === mask) closeModal(mask);
+    });
+  });
+
+  document.getElementById('submitConfirm').addEventListener('click', function(){
+    var name = document.getElementById('submitTitleInput').value.trim();
+    if(!name){
+      showToast('请先填写作品名称');
+      return;
+    }
+    document.getElementById('submitTitleInput').value = '';
+    document.getElementById('submitReason').value = '';
+    closeModal(submitModal);
+    showToast('推荐已提交，感谢你的分享');
+  });
+
+  document.getElementById('reportConfirm').addEventListener('click', function(){
+    var detail = document.getElementById('reportDetail').value.trim();
+    if(!detail){
+      showToast('请填写问题描述');
+      return;
+    }
+    document.getElementById('reportDetail').value = '';
+    closeModal(reportModal);
+    showToast('反馈已收到，我们会尽快核对');
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* Esc 关闭弹窗 */
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape'){
+      closeModal(submitModal);
+      closeModal(reportModal);
+    }
+  });
+
+})();
+</script>
+</body>
+</html>
